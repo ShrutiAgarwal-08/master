@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841200283987",
+    "project_id": "fcm-poc-14474",
+    "storage_bucket": "fcm-poc-14474.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841200283987:android:23a9ee2425838ce12231a6",
+        "android_client_info": {
+          "package_name": "com.example.todo_bloc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtn_TUk6IxB7nea1tYwPW4Cuf7D6-0IWw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
